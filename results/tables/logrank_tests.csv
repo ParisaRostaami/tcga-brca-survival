@@ -1,0 +1,5 @@
+endpoint,grouping,n,p
+os,subtype,927,0.088
+os,stage,1016,7.8e-05
+pfs,subtype,926,0.37
+pfs,stage,1014,1.5e-06
