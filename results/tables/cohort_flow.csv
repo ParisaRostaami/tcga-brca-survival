@@ -1,0 +1,6 @@
+step,patients,excluded
+TCGA-BRCA PanCancer Atlas patients,1084,0
+female,1072,12
+stage I-III,1035,37
+no neoadjuvant therapy,1029,6
+overall-survival time > 0,1016,13
