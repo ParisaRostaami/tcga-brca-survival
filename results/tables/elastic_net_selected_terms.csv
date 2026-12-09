@@ -1,0 +1,15 @@
+endpoint,alpha,term,coef,exp_coef
+os,0.05926,stage_III,1.1814,3.259
+os,0.05926,subtype_Her2,0.8573,2.357
+os,0.05926,subtype_Normal-like,0.5978,1.818
+os,0.05926,age,0.5423,1.72
+os,0.05926,subtype_LumB,0.4886,1.63
+os,0.05926,subtype_Basal,0.4518,1.571
+os,0.05926,stage_II,0.3885,1.475
+pfs,0.05926,stage_III,1.259,3.522
+pfs,0.05926,subtype_Her2,0.5033,1.654
+pfs,0.05926,subtype_Basal,0.4703,1.6
+pfs,0.05926,stage_II,0.3614,1.435
+pfs,0.05926,subtype_Normal-like,0.326,1.385
+pfs,0.05926,age,0.0935,1.098
+pfs,0.05926,subtype_LumB,-0.0381,0.963
