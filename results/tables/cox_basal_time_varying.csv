@@ -1,0 +1,5 @@
+endpoint,term,basal_events,HR,CI_low,CI_high,p
+os,"Basal vs LumA, months 0-36",13,3.25,1.63,6.48,0.00083
+os,"Basal vs LumA, after 36 months",7,0.8,0.35,1.8,0.58
+pfs,"Basal vs LumA, months 0-36",18,2.46,1.36,4.42,0.0027
+pfs,"Basal vs LumA, after 36 months",6,0.77,0.32,1.87,0.57

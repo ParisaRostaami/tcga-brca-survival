@@ -1,0 +1,15 @@
+endpoint,term,test_statistic,p
+os,Age (per 10 years),2.89,0.089
+os,Stage II vs I,0.18,0.67
+os,Stage III vs I,4.88,0.027
+os,Basal vs LumA,8.19,0.0042
+os,Her2 vs LumA,1.65,0.2
+os,LumB vs LumA,1.15,0.28
+os,Normal-like vs LumA,0.01,0.91
+pfs,Age (per 10 years),7.35,0.0067
+pfs,Stage II vs I,0.67,0.41
+pfs,Stage III vs I,3.38,0.066
+pfs,Basal vs LumA,8.26,0.0041
+pfs,Her2 vs LumA,2.3,0.13
+pfs,LumB vs LumA,0.77,0.38
+pfs,Normal-like vs LumA,0.48,0.49
