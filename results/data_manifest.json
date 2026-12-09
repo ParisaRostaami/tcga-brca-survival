@@ -1,0 +1,17 @@
+{
+  "source": "https://www.cbioportal.org/api",
+  "study": "brca_tcga_pan_can_atlas_2018",
+  "expression_profile": "brca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna",
+  "downloaded_utc": "2026-12-09T06:02:45+00:00",
+  "counts": {
+    "patients": 1084,
+    "samples": 1084,
+    "expression_samples": 1082
+  },
+  "pam50_genes_missing": [],
+  "md5": {
+    "clinical_patient.csv": "0d3f929a0a3446ab757eedcefcb7acbf",
+    "clinical_sample.csv": "4ef3ab7bc9ac422016a7d798b97507c9",
+    "expression_pam50.csv": "bb6ba2249efe9c8fd48f90006f68fc5e"
+  }
+}
