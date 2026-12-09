@@ -1,0 +1,17 @@
+endpoint,grouping,group,n,events,surv_60m,ci_low,ci_high
+os,subtype,LumA,475,47,0.889,0.835,0.926
+os,subtype,LumB,185,25,0.796,0.676,0.875
+os,subtype,Her2,70,12,0.803,0.646,0.896
+os,subtype,Basal,163,20,0.83,0.728,0.896
+os,subtype,Normal-like,34,6,0.685,0.387,0.86
+os,stage,I,181,16,0.908,0.818,0.955
+os,stage,II,597,66,0.852,0.799,0.892
+os,stage,III,238,44,0.734,0.638,0.809
+pfs,subtype,LumA,474,50,0.83,0.768,0.877
+pfs,subtype,LumB,185,19,0.802,0.678,0.882
+pfs,subtype,Her2,70,11,0.819,0.668,0.905
+pfs,subtype,Basal,163,24,0.77,0.665,0.846
+pfs,subtype,Normal-like,34,6,0.714,0.454,0.866
+pfs,stage,I,179,15,0.878,0.784,0.933
+pfs,stage,II,597,62,0.832,0.778,0.874
+pfs,stage,III,238,47,0.661,0.557,0.746
